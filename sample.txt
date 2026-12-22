@@ -1,0 +1,6 @@
+
+Python is a powerful programming language.
+Python is easy to learn.
+Programming helps us solve problems.
+Python is useful for data analytics.
+Learning Python improves coding skills.
